@@ -119,11 +119,37 @@ What that looks like in my own repositories:
 
 - [FedPath](https://gofedpath.com): helps small businesses discover government opportunities and work through bid decisions and proposal preparation.
 - [Useful Little Tools](https://usefullittletools.app): practical tools for developers, engineering teams, and people learning technical concepts.
-- [Berkeley Omnium](https://berkeleyomnium.com): a community cycling event website, built for clear information and mobile use.
 
-## Beyond engineering
+## Cycling community
 
-I ride bikes and help organize community bike racing, including the Berkeley Omnium.
+I ride bikes and help organize community bike racing, including the Berkeley Omnium. I also built the websites for the race and for Berkeley Bicycle Club, the club that puts it on.
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://berkeleybikeclub.org"><img src="assets/berkeley-bike-club.jpg" alt="Berkeley Bicycle Club homepage: the headline Come ride with us over a video of club riders on Lucas Valley Road in Marin"></a>
+</td>
+<td width="50%" valign="top">
+<a href="https://berkeleyomnium.com"><img src="assets/berkeley-omnium.jpg" alt="Berkeley Omnium homepage: the headline Saturday on the Three Bears. Sunday downtown. over a video of the road race field"></a>
+</td>
+</tr>
+<tr>
+<td valign="top">
+
+**[Berkeley Bicycle Club](https://berkeleybikeclub.org)**: the club's new site, replacing its Squarespace one. Each weekly group ride lists its pace, meeting point and whether the group waits, so a new rider can pick one on a phone before heading out. The old URLs carry over, and the club's article archive is imported at build time.
+
+Astro with React islands on S3, a Cloudflare Worker for redirects, and a small Lambda function that sends form mail through SES.
+
+</td>
+<td valign="top">
+
+**[Berkeley Omnium](https://berkeleyomnium.com)**: the official site for the two-day race weekend, the Berkeley Hills Road Race (run since 1957) and the Berkeley Streets Criterium downtown. Racers and sponsors come first, with separate paths for first-timers, juniors, volunteers and spectators, and a 3D view of the Three Bears climbs. Proceeds go to East Bay high school mountain bike teams.
+
+React, TypeScript, Vite, Three.js.
+
+</td>
+</tr>
+</table>
 
 ## Contact
 
