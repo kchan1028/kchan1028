@@ -63,7 +63,7 @@ Each repository documents its decisions, test coverage and known limitations alo
 
 ### Contributions to other projects
 
-- **[Volunteer](https://github.com/paulhainsworth/volunteer):** a volunteer signup and roster app for bike race organizers, maintained by Paul Hainsworth. I've contributed 40+ merged pull requests, mostly security hardening and test coverage: tighter Supabase row-level access to contact and emergency-contact data, authorized and rate-limited sign-in mail, named admin invitations in place of a shared setup, guardian consent for minor volunteers, a reproducible local database bootstrap, and Playwright regression tests for volunteers, leaders and admins. Svelte, Supabase (PostgreSQL), Vercel · [My pull requests](https://github.com/paulhainsworth/volunteer/pulls?q=is%3Apr+author%3Akchan1028)
+- **[Volunteer](https://github.com/paulhainsworth/volunteer):** a volunteer signup and roster app for bike race organizers, maintained by Paul Hainsworth. It's live as the [Berkeley Omnium Volunteer Hub](https://volunteer.berkeleyomnium.com/), where volunteers sign up for 2027 race shifts. I've contributed 80+ merged pull requests, mostly security hardening and test coverage: tighter Supabase row-level access to contact and emergency-contact data, authorized and rate-limited sign-in mail, named admin invitations in place of a shared setup, guardian consent for minor volunteers, a reproducible local database bootstrap, and Playwright regression tests for volunteers, leaders and admins. Svelte, Supabase (PostgreSQL), Vercel · [My pull requests](https://github.com/paulhainsworth/volunteer/pulls?q=is%3Apr+author%3Akchan1028)
 
 ## Selected impact
 
