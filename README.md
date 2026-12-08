@@ -122,7 +122,7 @@ What that looks like in my own repositories:
 
 ## Cycling community
 
-I ride bikes and help organize community bike racing, including the Berkeley Omnium. I also built the websites for the race and for Berkeley Bicycle Club, the club that puts it on.
+I ride bikes and help organize community bike racing, including the Berkeley Omnium. I also built the websites for the race and for Berkeley Bicycle Club, the club that puts it on, and I contribute to the app race volunteers sign up with.
 
 <table>
 <tr>
@@ -146,6 +146,18 @@ Astro with React islands on S3, a Cloudflare Worker for redirects, and a small L
 **[Berkeley Omnium](https://berkeleyomnium.com)**: the official site for the two-day race weekend, the Berkeley Hills Road Race (run since 1957) and the Berkeley Streets Criterium downtown. Racers and sponsors come first, with separate paths for first-timers, juniors, volunteers and spectators, and a 3D view of the Three Bears climbs. Proceeds go to East Bay high school mountain bike teams.
 
 React, TypeScript, Vite, Three.js.
+
+</td>
+</tr>
+<tr>
+<td valign="top">
+<a href="https://volunteer.berkeleyomnium.com/"><img src="assets/volunteer-hub.jpg" alt="Berkeley Omnium Volunteer Hub homepage: the headline Help grow East Bay youth cycling above photos of race volunteers"></a>
+</td>
+<td valign="top">
+
+**[Berkeley Omnium Volunteer Hub](https://volunteer.berkeleyomnium.com/)**: where volunteers sign up for race-weekend shifts. Sign-in is by emailed link, and a parent or guardian signs the waiver for volunteers under 18. Paul Hainsworth built and maintains the app; I've contributed 80+ merged pull requests to it, mostly security hardening and tests ([details](#contributions-to-other-projects)).
+
+Svelte, Supabase (PostgreSQL), Vercel.
 
 </td>
 </tr>
